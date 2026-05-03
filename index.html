@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Verdant Vibe – Premium plants for every space. Shop rare, trending and gifting plants online." />
+  <title>Verdant Vibe | Premium Plant Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- Background Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Verdant<span class="logo-accent">Vibe</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="icon-btn" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content reveal">
+      <p class="hero-tag"><span class="dot"></span> Nature's Finest Collection</p>
+      <h1 class="hero-heading">Fresh Plants<br /><span class="gradient-text">for Every Space</span></h1>
+      <p class="hero-sub">Bring life, color, and calm into your home with our curated collection of premium indoor
+        & outdoor plants — handpicked for beauty and wellness.</p>
+      <div class="hero-btns">
+        <a href="#shop" class="btn btn-primary ripple">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Plant Varieties</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>12K+</strong><span>Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap reveal-right">
+      <div class="hero-glow"></div>
+      <div class="hero-ring"></div>
+      <img
+        src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/hero_plant_1777794341449.png"
+        alt="Premium Monstera Plant" class="hero-img float-anim" />
+      <div class="badge-floating badge-1"><i class="fas fa-leaf"></i> 100% Organic</div>
+      <div class="badge-floating badge-2"><i class="fas fa-truck"></i> Free Delivery</div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING ===== -->
+  <section class="section trending" id="shop">
+    <div class="section-header reveal">
+      <p class="section-tag">🌱 What's Hot</p>
+      <h2 class="section-title">Trending <span class="gradient-text">Plants</span></h2>
+      <p class="section-sub">Our most-loved picks this season — curated for beauty, air quality & vibes.</p>
+    </div>
+    <div class="cards-grid">
+
+      <div class="plant-card reveal" data-price="899">
+        <div class="card-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/hero_plant_1777794341449.png"
+            alt="Monstera Deliciosa" />
+          <span class="card-badge">Bestseller</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Indoor</p>
+          <h3 class="card-name">Monstera Deliciosa</h3>
+          <p class="card-desc">The iconic split-leaf beauty. Perfect statement plant for living rooms.</p>
+          <div class="card-footer">
+            <span class="card-price">₹899</span>
+            <button class="btn-add ripple" onclick="addToCart(this, 'Monstera Deliciosa', 899)">
+              <i class="fas fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="plant-card reveal" data-price="749">
+        <div class="card-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_fiddle_1777794428309.png"
+            alt="Fiddle Leaf Fig" />
+          <span class="card-badge new">New</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Statement</p>
+          <h3 class="card-name">Fiddle Leaf Fig</h3>
+          <p class="card-desc">A designer favourite — lush, dramatic foliage that commands attention.</p>
+          <div class="card-footer">
+            <span class="card-price">₹749</span>
+            <button class="btn-add ripple" onclick="addToCart(this, 'Fiddle Leaf Fig', 749)">
+              <i class="fas fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="plant-card reveal" data-price="499">
+        <div class="card-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_pothos_1777794455186.png"
+            alt="Golden Pothos" />
+          <span class="card-badge sale">Sale</span>
+        </div>
+        <div class="card-body">
+          <p class="card-category">Easy Care</p>
+          <h3 class="card-name">Golden Pothos</h3>
+          <p class="card-desc">Cascading golden-green vines, virtually impossible to kill. Ideal for
+            beginners.</p>
+          <div class="card-footer">
+            <span class="card-price">₹499</span>
+            <button class="btn-add ripple" onclick="addToCart(this, 'Golden Pothos', 499)">
+              <i class="fas fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="plant-card reveal" data-price="649">
+        <div class="card-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_snake_1777794505380.png"
+            alt="Snake Plant" />
+        </div>
+        <div class="card-body">
+          <p class="card-category">Air Purifier</p>
+          <h3 class="card-name">Snake Plant</h3>
+          <p class="card-desc">NASA-certified air purifier. Thrives in low light, tolerates neglect like a
+            champ.</p>
+          <div class="card-footer">
+            <span class="card-price">₹649</span>
+            <button class="btn-add ripple" onclick="addToCart(this, 'Snake Plant', 649)">
+              <i class="fas fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== BEST SELLERS BANNER ===== -->
+  <section class="promo-banner reveal">
+    <div class="promo-content">
+      <p class="promo-tag">Limited Offer</p>
+      <h2>Get <span class="gradient-text">20% Off</span> Your First Order</h2>
+      <p>Use code <strong>VERDANT20</strong> at checkout. Valid on all plants above ₹599.</p>
+      <a href="#shop" class="btn btn-primary ripple">Claim Offer <i class="fas fa-sparkles"></i></a>
+    </div>
+    <div class="promo-decor">
+      <div class="promo-circle c1"></div>
+      <div class="promo-circle c2"></div>
+      <i class="fas fa-seedling promo-icon"></i>
+    </div>
+  </section>
+
+  <!-- ===== BEST SELLERS ===== -->
+  <section class="section bestsellers">
+    <div class="section-header reveal">
+      <p class="section-tag">⭐ Top Picks</p>
+      <h2 class="section-title">Best <span class="gradient-text">Sellers</span></h2>
+    </div>
+    <div class="bestseller-grid">
+
+      <div class="bs-card reveal">
+        <div class="bs-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_snake_1777794505380.png"
+            alt="Snake Plant" />
+        </div>
+        <div class="bs-info">
+          <h4>Snake Plant</h4>
+          <span class="stars">★★★★★</span>
+          <p class="bs-price">₹649</p>
+          <button class="btn-add sm ripple" onclick="addToCart(this,'Snake Plant',649)"><i
+              class="fas fa-bag-shopping"></i> Buy</button>
+        </div>
+      </div>
+
+      <div class="bs-card reveal">
+        <div class="bs-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/hero_plant_1777794341449.png"
+            alt="Monstera" />
+        </div>
+        <div class="bs-info">
+          <h4>Monstera Deliciosa</h4>
+          <span class="stars">★★★★★</span>
+          <p class="bs-price">₹899</p>
+          <button class="btn-add sm ripple" onclick="addToCart(this,'Monstera Deliciosa',899)"><i
+              class="fas fa-bag-shopping"></i> Buy</button>
+        </div>
+      </div>
+
+      <div class="bs-card reveal">
+        <div class="bs-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_pothos_1777794455186.png"
+            alt="Pothos" />
+        </div>
+        <div class="bs-info">
+          <h4>Golden Pothos</h4>
+          <span class="stars">★★★★☆</span>
+          <p class="bs-price">₹499</p>
+          <button class="btn-add sm ripple" onclick="addToCart(this,'Golden Pothos',499)"><i
+              class="fas fa-bag-shopping"></i> Buy</button>
+        </div>
+      </div>
+
+      <div class="bs-card reveal">
+        <div class="bs-img-wrap">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_fiddle_1777794428309.png"
+            alt="Fiddle Leaf" />
+        </div>
+        <div class="bs-info">
+          <h4>Fiddle Leaf Fig</h4>
+          <span class="stars">★★★★★</span>
+          <p class="bs-price">₹749</p>
+          <button class="btn-add sm ripple" onclick="addToCart(this,'Fiddle Leaf Fig',749)"><i
+              class="fas fa-bag-shopping"></i> Buy</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== OCCASIONS ===== -->
+  <section class="section occasions">
+    <div class="section-header reveal">
+      <p class="section-tag">🎁 Gift Beautifully</p>
+      <h2 class="section-title">Plants for Every <span class="gradient-text">Occasion</span></h2>
+      <p class="section-sub">From celebrations to heartfelt gestures — we have the perfect green gift.</p>
+    </div>
+    <div class="occasions-grid">
+
+      <div class="occasion-card reveal">
+        <div class="occ-img">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/occasion_wedding_1777794634982.png"
+            alt="Wedding Plants" />
+          <div class="occ-overlay"></div>
+        </div>
+        <div class="occ-body">
+          <i class="fas fa-ring occ-icon"></i>
+          <h3>Weddings</h3>
+          <p>Lush table centrepieces and elegant green decor for your perfect day.</p>
+          <a href="#shop" class="occ-link">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="occasion-card reveal">
+        <div class="occ-img">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/hero_plant_1777794341449.png"
+            alt="Birthday Plants" />
+          <div class="occ-overlay"></div>
+        </div>
+        <div class="occ-body">
+          <i class="fas fa-birthday-cake occ-icon"></i>
+          <h3>Birthdays</h3>
+          <p>Surprise someone special with a living gift they'll cherish forever.</p>
+          <a href="#shop" class="occ-link">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="occasion-card reveal">
+        <div class="occ-img">
+          <img
+            src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_pothos_1777794455186.png"
+            alt="Gift Plants" />
+          <div class="occ-overlay"></div>
+        </div>
+        <div class="occ-body">
+          <i class="fas fa-gift occ-icon"></i>
+          <h3>Gift Sets</h3>
+          <p>Curated plant bundles, beautifully packaged for any heartfelt occasion.</p>
+          <a href="#shop" class="occ-link">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="about-inner">
+      <div class="about-img-wrap reveal">
+        <div class="about-glow"></div>
+        <img
+          src="C:/Users/SOMYA/.gemini/antigravity/brain/f83b7db9-48f5-4aa9-ab91-a64f7ba7c5cf/plant_fiddle_1777794428309.png"
+          alt="About Verdant Vibe" class="about-img" />
+        <div class="about-badge"><i class="fas fa-award"></i><span>Est. 2018</span></div>
+      </div>
+      <div class="about-content reveal-right">
+        <p class="section-tag">🌍 Our Story</p>
+        <h2 class="section-title">Born from a <span class="gradient-text">Love of Green</span></h2>
+        <p>Verdant Vibe started as a small balcony garden in Bengaluru and grew into India's most loved premium
+          plant brand. We believe every space deserves to breathe — and every person deserves the calm that
+          greenery brings.</p>
+        <p>We source only the healthiest, most beautiful specimens from certified nurseries across India, and
+          pack every order with love and expert care guides.</p>
+        <div class="about-features">
+          <div class="feat"><i class="fas fa-check-circle"></i> Expert-curated collection</div>
+          <div class="feat"><i class="fas fa-check-circle"></i> Eco-friendly packaging</div>
+          <div class="feat"><i class="fas fa-check-circle"></i> 7-day plant health guarantee</div>
+          <div class="feat"><i class="fas fa-check-circle"></i> Free care guide with every order</div>
+        </div>
+        <a href="#shop" class="btn btn-primary ripple">Shop Our Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials">
+    <div class="section-header reveal">
+      <p class="section-tag">💬 Reviews</p>
+      <h2 class="section-title">What Our <span class="gradient-text">Customers Say</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"My monstera arrived perfectly packed and is absolutely gorgeous. The care guide was super helpful
+          for a beginner like me!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div><strong>Ananya S.</strong><span>Mumbai</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Ordered a wedding centrepiece set — it was breathtaking! Every guest asked where we got the plants.
+          Verdant Vibe is the best!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#2e8b57">R</div>
+          <div><strong>Rohan M.</strong><span>Delhi</span></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Fast delivery, great quality and the packaging was so premium. Will definitely order again. The
+          snake plant is thriving!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#1a6b4a">P</div>
+          <div><strong>Priya K.</strong><span>Bengaluru</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-icon">🌿</span><span class="logo-text">Verdant<span
+              class="logo-accent">Vibe</span></span></a>
+        <p>Bringing nature's finest into your everyday spaces. Premium plants, premium experience.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest" class="social-btn"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#shop">Indoor Plants</a></li>
+          <li><a href="#shop">Outdoor Plants</a></li>
+          <li><a href="#shop">Succulents</a></li>
+          <li><a href="#shop">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay in the Green 🌱</h4>
+        <p>Get exclusive deals, care tips and new arrivals in your inbox.</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+          <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary ripple">Subscribe</button>
+        </form>
+        <p class="newsletter-note" id="newsletterMsg"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Verdant Vibe. All rights reserved. Made with 🌿 in India.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
